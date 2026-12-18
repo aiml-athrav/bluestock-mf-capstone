@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local database (regenerate with the ETL pipeline; schema.sql is committed instead)
+*.db
+*.sqlite
+
+# OS / editor
+.DS_Store
+.vscode/

@@ -1,0 +1,11 @@
+# Bluestock MF Analytics Capstone - dependencies
+# (sqlite3 ships with Python's standard library, so it is NOT pip-installed)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.0
+sqlalchemy>=2.0
+requests>=2.30
+scipy>=1.10
+jupyter>=1.0
